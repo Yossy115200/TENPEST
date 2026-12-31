@@ -1,0 +1,10 @@
+{
+  "file": "capture.iq",
+  "dtype": "<c8",
+  "layout": "interleaved I(float32), Q(float32), little-endian",
+  "sample_rate_hz": 12000000.0,
+  "sample_count": 3650000,
+  "duration_seconds": 0.30416666666666664,
+  "sha256": "f2275230610a2b00533ad2767c802e73764fd3d28e15a4aaaa6bb9c91df97641",
+  "units": "arbitrary units"
+}
